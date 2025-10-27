@@ -1,0 +1,80 @@
+
+====================================================================================================
+SIDE-BY-SIDE SENTENCE COMPARISON
+====================================================================================================
+
+Sentence #1 | Similarity: 0.941 | ✓✓✓ Excellent
+----------------------------------------------------------------------------------------------------
+ORIGINAL: At dawn, the desert salt flats mirrored bruised thunderclouds, turning the sky's
+         arguments into shimmering mosaics under migrating cranes.
+RETRANS:  At dawn, the desert’s salt flats mirrored bruised storm clouds, turning the sky’s
+         strife into gleaming mosaics beneath the flight of the migrating cranes.
+
+Sentence #2 | Similarity: 0.952 | ✓✓✓ Excellent
+----------------------------------------------------------------------------------------------------
+ORIGINAL: Autonomous reef drones mapped bleaching corals by moonlight, sowing lab-bred polyps
+         like gardeners, while whalesong pulsed through their composite hulls.
+RETRANS:  Autonomous underwater reef drones were mapping the bleaching corals by moonlight,
+         sowing lab-grown polyps like gardeners, while whale song pulsed through their
+         composite hulls.
+
+Sentence #3 | Similarity: 0.939 | ✓✓✓ Excellent
+----------------------------------------------------------------------------------------------------
+ORIGINAL: Before the train arrived, she balanced coffee and hope, reading dog-eared poems while
+         saxophone notes leaked from someone's headphones.
+RETRANS:  Before the train arrived, she navigated between coffee and hope, reading a book of
+         poetry with dog-eared pages, while strains of saxophone leaked from someone’s
+         headphones.
+
+Sentence #4 | Similarity: 0.897 | ✓✓✓ Excellent
+----------------------------------------------------------------------------------------------------
+ORIGINAL: My neighbor debates infinity while pruning roses, claiming thorns prove limits exist,
+         yet petals scatter arguments across the wind like confetti.
+RETRANS:  My neighbor waxes philosophical about infinity while pruning the rose bushes,
+         claiming that the thorns prove the existence of boundaries, but the petals scatter
+         his arguments to the wind like confetti.
+
+Sentence #5 | Similarity: 0.869 | ✓✓✓ Excellent
+----------------------------------------------------------------------------------------------------
+ORIGINAL: After calibrating the collider, we celebrated tiny victories; a muon's unexpected
+         wobble, and surprisingly good cafeteria tacos with cilantro today.
+RETRANS:  After calibrating the particle accelerator, we celebrated small wins: an unexpected
+         muon oscillation and cafeteria tacos that were, to our surprise, especially delicious
+         with cilantro today.
+
+Sentence #6 | Similarity: 0.953 | ✓✓✓ Excellent
+----------------------------------------------------------------------------------------------------
+ORIGINAL: In the quiet museum, a restored seascape whispered turpentine memories, as fresh
+         varnish trapped storms that once escaped their frame.
+RETRANS:  In the hush of the museum, a restored seascape whispered memories of turpentine,
+         while fresh varnish trapped storms that once escaped the frame.
+
+Sentence #7 | Similarity: 0.964 | ✓✓✓ Excellent
+----------------------------------------------------------------------------------------------------
+ORIGINAL: A green comet swept past like a conductor's baton, and radio telescopes caught the
+         orchestra: hydrogen, dust, and distant thunder.
+RETRANS:  A green comet sped by like a conductor’s baton, and radio telescopes picked up the
+         orchestra: hydrogen, dust, and distant thunder.
+
+Sentence #8 | Similarity: 0.918 | ✓✓✓ Excellent
+----------------------------------------------------------------------------------------------------
+ORIGINAL: My grandmother measured noodles by listening; when the rolling boil sang properly,
+         she added mushrooms, secrets, and a splashy laugh.
+RETRANS:  My grandmother would gauge the noodles' doneness by ear; when the water sang as it
+         should, at a rolling boil, she would add mushrooms, secrets, and splashing laughter.
+
+Sentence #9 | Similarity: 0.980 | ✓✓✓ Excellent
+----------------------------------------------------------------------------------------------------
+ORIGINAL: My smart apartment argued with itself about the thermostat, quoting Stoics, while
+         outside the hallway bees colonized a neglected ficus.
+RETRANS:  My smart apartment argued with itself about the thermostat, quoting the Stoics;
+         meanwhile, in the hallway, bees established a colony in the neglected ficus.
+
+Sentence #10 | Similarity: 0.972 | ✓✓✓ Excellent
+----------------------------------------------------------------------------------------------------
+ORIGINAL: We climbed to the mountain monastery at twilight, traded boots for silence, and drank
+         jasmine tea among scrolls breathing dust.
+RETRANS:  We climbed to the mountain monastery at twilight, changed our boots in silence, and
+         drank jasmine tea among scrolls that breathed dust.
+
+====================================================================================================

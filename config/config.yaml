@@ -1,0 +1,31 @@
+# Turing Translation Machine Configuration
+
+models:
+  openai:
+    chat_model: "gpt-5"
+    embedding_model: "text-embedding-3-small"
+  anthropic:
+    chat_model: "claude-sonnet-4-5-20250929"
+    # Note: Anthropic doesn't provide embeddings
+    # Will use sentence-transformers or OpenAI embeddings as fallback
+
+settings:
+  max_sentences: 100
+  words_per_sentence: 20
+  word_variance: 5  # +/- variance in word count
+  temperature: 0.7
+  max_retries: 3
+  retry_delay: 2  # seconds
+
+paths:
+  output_dir: "outputs"
+  api_keys_file: "api_keys.txt"
+
+visualization:
+  format: "png"
+  dpi: 300
+  figure_size: [14, 10]
+  colors:
+    high_similarity: "#4CAF50"  # Green
+    medium_similarity: "#FFC107"  # Yellow
+    low_similarity: "#F44336"  # Red
